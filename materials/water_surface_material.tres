@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bf4lvc3pxrgat"]
+
+[ext_resource type="Texture2D" uid="uid://cvl2eb6ygdc8u" path="res://textures/water.png" id="1_bgcgg"]
+
+[resource]
+transparency = 1
+albedo_color = Color(0.51040006, 0.65207994, 0.88, 0.09019608)
+roughness = 0.41
+normal_enabled = true
+normal_scale = -0.33
+normal_texture = ExtResource("1_bgcgg")
+refraction_enabled = true
+refraction_scale = 0.34
+refraction_texture = ExtResource("1_bgcgg")
+uv1_scale = Vector3(3.3, 3.3, 3.3)
+uv1_offset = Vector3(618.83527, 0, 0)
+proximity_fade_distance = 0.01
